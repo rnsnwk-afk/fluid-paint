@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Течение — жидкие краски</title>
+<meta name="claude:search" content="Жидкие краски в браузере: расчёт течения идёт на видеокарте, цвета тянутся за пальцем и смешиваются. Три режима: светящиеся струи, краска на бумаге и мраморирование каплями, палочкой и гребнем. Сохраняет картинку 4K и видео.">
+<meta name="description" content="Краски текут и смешиваются за пальцем: свет, краска на бумаге и мраморный узор. Сохранение в PNG 4K и видео.">
+<meta property="og:title" content="Течение — жидкие краски">
+<meta property="og:description" content="Краски текут и смешиваются за пальцем: свет, краска на бумаге и мраморный узор. Сохранение в PNG 4K и видео.">
+<meta name="theme-color" content="#040a1c">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Onest:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Поле для красок"></canvas>
+<header class="top"><h1>Течение</h1>
+<button type="button" class="ib" id="undo" data-icon="undo" aria-label="Отменить" disabled></button>
+<button type="button" class="ib" id="pause" aria-label="Остановить"></button>
+<button type="button" class="ib" id="clear" data-icon="trash" aria-label="Чистый лист"></button>
+<button type="button" class="ib" id="full" data-icon="eye" aria-label="Спрятать кнопки"></button></header>
+<p class="hint">Ведите пальцем по экрану</p>
+</main>
+<aside class="panel" aria-label="Настройки"></aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>

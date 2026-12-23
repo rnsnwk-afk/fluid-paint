@@ -1,0 +1,18 @@
+{
+  "name": "Течение — жидкие краски",
+  "short_name": "Течение",
+  "description": "Краски текут и смешиваются за пальцем: свет, краска на бумаге и мраморный узор. Сохранение в PNG 4K и видео.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#040a1c",
+  "theme_color": "#040a1c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
